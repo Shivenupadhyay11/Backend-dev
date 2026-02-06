@@ -1,0 +1,5 @@
+
+CPU: AMD Ryzen 3 3250U with Radeon Graphics         
+Total Memory: 6354100224
+Platform: win32
+------------------------
