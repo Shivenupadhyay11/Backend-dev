@@ -1,0 +1,19 @@
+// Difference between Synchronous and Asynchronous file operations.
+Synchronous file operations ->
+Synchronous operations me program tab tak ruk jata hai jab tak file ka kaam complete na ho jaaye.
+Isse event loop block ho jata hai, matlab baaki kaam wait karte rehte hain.
+
+Asynchronous file operations ->
+Asynchronous operations me file ka kaam background me hota hai aur program aage badhta rehta hai.
+Jab kaam complete hota hai, tab callback ya promise call hota hai.
+
+// When should you use file streams instead of reading the entire file?
+File streams should be used when:
+
+The file is very large (logs, videos, backups)
+
+You want to reduce memory usage
+
+Data needs to be processed piece by piece
+
+Streams read data in small chunks instead of loading the whole file into memory, making applications more efficient and stable.
